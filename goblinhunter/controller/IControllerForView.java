@@ -28,4 +28,5 @@ public interface IControllerForView {
 
     public int  getDeltaY();
 
+    int[][] getGameAreaArray();
 }

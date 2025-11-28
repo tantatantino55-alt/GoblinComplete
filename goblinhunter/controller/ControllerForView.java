@@ -66,6 +66,11 @@ public class ControllerForView implements IControllerForView{
     }
 
     @Override
+    public int[][] getGameAreaArray() {
+        return Model.getInstance().getGameAreaArray();
+    }
+
+    @Override
     public void PlaceBomb() {
 
     }

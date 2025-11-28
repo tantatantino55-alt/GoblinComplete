@@ -21,7 +21,7 @@ public class Model implements IModel{  //---------------------------------------
     private Player player;
 
     //TEST MAP
-    private static final int[][] TEST_MAP = {
+    private static final int[][] testMap = {
             {0,1,0,0,0,0,0,0,0,0,0,0,0},
             {0,1,0,0,0,0,0,0,0,0,0,0,0},
             {0,1,1,1,1,0,0,0,0,0,0,0,0},
@@ -40,12 +40,12 @@ public class Model implements IModel{  //---------------------------------------
         this.gameAreaArray = new int[Config.GRID_HEIGHT][Config.GRID_WIDTH];
         int startX = Config.GRID_OFFSET_X + 0 * Config.TILE_SIZE;
         int startY = Config.GRID_OFFSET_Y + 0 * Config.TILE_SIZE;
-        this.loadMap(TEST_MAP);
+        this.loadGameArea(testMap);
         this.player = new Player(startX, startY);
 
     }
 
-    private void loadMap(int[][] map){
+    private void loadGameArea(int[][] map){
         for (int i = 0; i < Config.GRID_HEIGHT; i++)
            for (int j = 0; j < Config.GRID_WIDTH; j++)
                this.gameAreaArray[i][j] = map[i][j];
@@ -68,6 +68,9 @@ public class Model implements IModel{  //---------------------------------------
     }
     public int yCoordinatePlayer() {
         return this.player.getYCoordinate();
+    }
+    public int[][] getGameAreaArray() {
+        return this.testMap;
     }
 
 

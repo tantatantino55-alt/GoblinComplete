@@ -30,4 +30,6 @@ public interface IModel {
     public int getPlayerDeltaX();
 
     public int getPlayerDeltaaY();
+
+    int[][] getGameAreaArray();
 }

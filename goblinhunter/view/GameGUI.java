@@ -29,7 +29,7 @@ public class GameGUI extends JFrame{
         this.gamePanel = new GamePanel(drawer);
         Container contPane = this.getContentPane();
         contPane.setLayout(new BorderLayout());
-        contPane.add(this.gamePanel, BorderLayout.CENTER);
+        contPane.add(this.gamePanel,BorderLayout.CENTER);
         this.pack();
         this.setVisible(true);
     }

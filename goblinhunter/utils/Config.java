@@ -11,7 +11,7 @@ public class Config {
     // 2. DIMENSIONI RENDERIZZAZIONE (FISICHE)
     // ====================================================================
     // Dimensione di una singola cella/tile in pixel.
-    public static final int TILE_SIZE = 48;
+    public static final int TILE_SIZE = 64;
 
     // Dimensioni calcolate del GamePanel (Griglia 13x11)
     public static final int GAME_PANEL_WIDTH = GRID_WIDTH * TILE_SIZE;  // 13 * 48 = 624 px
@@ -70,8 +70,8 @@ public class Config {
     // ====================================================================
     // 7. COORDINATE
     // ====================================================================
-    public static final int GRID_OFFSET_X = 168;
-    public static final int GRID_OFFSET_Y = 136;
+    public static final int GRID_OFFSET_X = 0;
+    public static final int GRID_OFFSET_Y = 0;
 
     public static final int MIN_X = GRID_OFFSET_X;
     public static final int MAX_X = GRID_OFFSET_X + GAME_PANEL_WIDTH - TILE_SIZE;

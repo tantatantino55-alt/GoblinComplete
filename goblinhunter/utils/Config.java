@@ -84,8 +84,8 @@ public class Config {
     // ====================================================================
 
     // --- TILES ---
-    public static final String TILE_FLOOR = "/images/floor.png";
-    public static final String TILE_WALL_INDESTRUCTIBLE = "/images/sand.png";
+    public static final String TILE_FLOOR = "/floor.png";
+    public static final String TILE_WALL_INDESTRUCTIBLE = "/sand.png";
     //public static final String TILE_WALL_DESTRUCTIBLE = "/images/wall_destructible.png";
 
     //stringhe con il path delle sprite sheet
